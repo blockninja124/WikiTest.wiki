@@ -18,83 +18,58 @@
 
 ### Visual info, e.g. texture:
 
-`texture_id`: string, the 
+`texture_id`: string, the name of a texture file located in `../assets/cosmos/textures/` (file extension is not needed)
 
 `glowing`: boolean, whether the planet is glowing
 
+<details>
+<summary>Glowing data</summary>
+
 #### If glowing is true the following info is required:
-`"core_color": {
-        "r": 
-        "g": 
-        "b": 
-}`
-      "bloom_color": {
-        "r": 
-        "g": 
-        "b": 
-      }
-// the core color represent the inner color of the glowing object. so most suns/stars its set to 255 each. the maximum is 255
-// the bloom color represents the outer bloom color( to make a black hole all core values need to be 0 and bloom to be 255)
 
-layer(represents how detailed you want the glowing object to be[sweet spot 64]
+`core_color`: dictionary, needs "r", "g" and "b" keys with integer values from 0 to 255
 
-ringed(logic to clarify if the object has rings)
+`bloom_color`: dictionary, needs "r", "g" and "b" keys with integer values from 0 to 255
 
-//if ringged if true then it needs ring data (the current largest ring system is of j1407b)
-//the data in rings goes like this
-"ring_data": {
-        "ring1": {
-          "texture_id": "jb1",
-          "radius": 3000,
-          "scale_radius": 6300.0,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        },
-        "ring2": {
-          "texture_id": "jb2",
-          "radius": 6000,
-          "scale_radius": 14028.0,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        },
-        "ring3": {
-          "texture_id": "jb3",
-          "radius": 9000,
-          "scale_radius": 28000,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        },
-        "ring4": {
-          "texture_id": "jb4",
-          "radius": 12000,
-          "scale_radius": 56000,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        },
-        "ring5": {
-          "texture_id": "jb5",
-          "radius": 15000,
-          "scale_radius": 112000,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        },
-        "ring6": {
-          "texture_id": "jb6",
-          "radius": 18000,
-          "scale_radius": 224000,
-          "flip_y": true,
-          "flip_x": false,
-          "flip_z": false
-        }
-      }
+The core color controls the inner color of the glowing object. Most stars use 255 for everything.
 
-//radius indicates radius from centre of main object. this is required for distance calculation but can be played with
-// scale radius indicates the size of rings individually not mainobject+(scaleradius)
+The bloom color represents the outer bloom color. A black hole uses 0, 0, 0 for core and 255, 255, 255 for bloom.
+
+`layer`: integer, controls how detailed the planets glow is. 64 is recommended
+</details>
+
+`ringed`: boolean, controls whether the planet has rings
+
+<details>
+<summary>Ringed data</summary>
+
+#### If ringed is true the following info is required:
+
+`"ring_data"`: dictionary, contains unlimited ring objects specified with string names
+
+e.g.
+
+`"ring_data": {`
+
+  `"ring1": {ringdata},`
+
+  `"ringtwo": {ringdata}`
+
+`}`
+
+A ring must have the following:
+
+`"texture_id"`: string, the name of a texture file located in `../assets/cosmos/textures/` (file extension is not needed)
+
+`"radius"`: integer, radius from centre of planet. Required for distance calculations
+
+`"scale_radius"`: integer, todo: figure this out
+
+`"flip_y"`: boolean, see more info below
+
+`"flip_x"`: boolean, see more info below
+
+`"flip_z"`: boolean, see more info below
 
 //since rings can be tilted. logic for it has been added.
 
@@ -107,7 +82,12 @@ flip_z
 // flip the axis which you think the ring faces the most. so multiple flips can be done as well
 // for genral data uranus rings are flipped to x
 
-attached_dimention_id(clarifies which dimention target for rendering
+//radius indicates radius from centre of main object. this is required for distance calculation but can be played with
+// scale radius indicates the size of rings individually not planetR+(scaleradius)
+
+</details>
+
+`attached_dimention_id`: string, todo: figure out
 
 skybox_data:
 //contains skybox data
