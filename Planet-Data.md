@@ -89,6 +89,4 @@ flip_z
 
 `attached_dimention_id`: string, todo: figure out
 
-skybox_data:
-//contains skybox data
-`
+`skybox_data`: dictionary, contains the skybox?
