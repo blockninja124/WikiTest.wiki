@@ -16,7 +16,8 @@ Solar system files are stored under the cosmic namespace, in the cosmic_data fol
 "attached_dimention_id": string, must be a namespace:name linking to a dimension
 "skybox_data": JSON object, contains the following:
 
-<details summary=“Skybox data”>
+<details>
+<summary=“Skybox data”>
 
 </details>
     "attached_skybox_texture_id": "skybox_solar",
