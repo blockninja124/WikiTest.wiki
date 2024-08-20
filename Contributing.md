@@ -17,8 +17,11 @@ Surround JSON keys with code blocks as well as quotation marks, as they would ap
 You may come across a file that has embedded json objects. What I mean by that is for example:
 
 `“key”`: {
+
   `“key2”`: int, value,
+
   `“key3”`: int, value2
+
 }
  
 Now when this situation arises, I recommend two things.
