@@ -12,4 +12,5 @@ Dimension data is commonly used in a solar system file to set the dimension sett
 
 `"air_resistance"`: int, ???
 
+
 *planet dimensions have not been implemented yet
