@@ -1,4 +1,4 @@
-# Planet data is a json file
+Planet data is a json object, usually embedded into a solar system file.
 ## Valid attributes:
 
 ### Basic info, e.g. position:
@@ -36,6 +36,9 @@ The core color controls the inner color of the glowing object. Most stars use 25
 The bloom color represents the outer bloom color. A black hole uses 0, 0, 0 for core and 255, 255, 255 for bloom.
 
 `layer`: integer, controls how detailed the planets glow is. 64 is recommended
+
+***
+
 </details>
 
 `ringed`: boolean, controls whether the planet has rings
@@ -84,6 +87,8 @@ flip_z
 
 //radius indicates radius from centre of main object. this is required for distance calculation but can be played with
 // scale radius indicates the size of rings individually not planetR+(scaleradius)
+
+***
 
 </details>
 
