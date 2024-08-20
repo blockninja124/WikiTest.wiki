@@ -25,7 +25,8 @@ You may come across a file that has embedded json objects. What I mean by that i
 }
  
 Now when this situation arises, I recommend two things.
-1. If the object has lots of keys, or is used in multiple files (for example dimension data), then make a new wiki page explaining it and simply link the page in the file. So
+
+If the object has lots of keys, or is used in multiple files (for example dimension data), then make a new wiki page explaining it and simply link the page in the file. So
 
 `“key”`: JSON object, see the page on xyz
 
