@@ -31,7 +31,7 @@ Now when this situation arises, I recommend two things.
 
 OR, if the dictionary is small and not used elsewhere, simply do an embedded block using
 
-< detail>
+< details>
 
 < summary>Xyz data< /summary>
 
@@ -39,12 +39,12 @@ OR, if the dictionary is small and not used elsewhere, simply do an embedded blo
 
 ***
 
-< /detail>
+< /details>
 
 (Spaces have been added to the beginning to prevent embedding here)
 
 This would turn into:
-<detail>
+<details>
 <summary>key data</summary>
 
 `“key2”`: int, value
@@ -53,4 +53,4 @@ This would turn into:
 
 ***
 
-</detail>
+</details>
