@@ -19,3 +19,5 @@ Solar system files are stored under the cosmic namespace, in the cosmic_data fol
 `"skybox_data"`: JSON object, see the page on Skybox data
 
 `“dimensional_data"`: JSON object, see the page on dimensional data
+
+todo: gui data
